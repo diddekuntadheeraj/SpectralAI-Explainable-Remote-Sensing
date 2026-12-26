@@ -1,0 +1,42 @@
+{
+  "run_name": "vit",
+  "model_name": "VIT",
+  "input_mode": "13-band",
+  "image_size": 64,
+  "test_samples": 4050,
+  "params_count": 150497,
+  "epochs": 10,
+  "train_seconds": 1948.36,
+  "test_accuracy": 0.9659,
+  "macro_f1": 0.9648,
+  "weighted_f1": 0.9658,
+  "ece": 0.0405,
+  "mean_entropy": 0.3475,
+  "mean_band_attention": {
+    "B01": 0.48079,
+    "B02": 0.40261,
+    "B03": 0.57102,
+    "B04": 0.47373,
+    "B05": 0.36554,
+    "B06": 0.50413,
+    "B07": 0.53514,
+    "B08": 0.43509,
+    "B8A": 0.36092,
+    "B09": 0.3397,
+    "B10": 0.58317,
+    "B11": 0.51473,
+    "B12": 0.47765
+  },
+  "per_class_f1": {
+    "AnnualCrop": 0.9514,
+    "Forest": 0.9923,
+    "HerbaceousVegetation": 0.9601,
+    "Highway": 0.9303,
+    "Industrial": 0.9735,
+    "Pasture": 0.9617,
+    "PermanentCrop": 0.9344,
+    "Residential": 0.9758,
+    "River": 0.9693,
+    "SeaLake": 0.9989
+  }
+}

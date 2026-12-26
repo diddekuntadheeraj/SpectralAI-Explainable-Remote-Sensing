@@ -1,0 +1,747 @@
+{
+  "run_name": "cnn",
+  "n_clusters": 12,
+  "silhouette_score": 0.5053,
+  "sample_count": 3000,
+  "concepts": [
+    {
+      "concept_id": 0,
+      "name": "C00",
+      "semantic_tag": "High-NDVI Dense Vegetation (Highway)",
+      "size": 291,
+      "dominant_class": "Highway",
+      "purity": 0.9828,
+      "mean_ndvi": 0.5083,
+      "mean_ndwi": -0.4561,
+      "mean_ndbi": -0.3934,
+      "mean_spectrum": [
+        1233.42,
+        1005.72,
+        926.39,
+        808.68,
+        1079.72,
+        2078.22,
+        2570.21,
+        2480.39,
+        604.09,
+        10.68,
+        1879.32,
+        1079.85,
+        2847.5
+      ],
+      "class_distribution": {
+        "HerbaceousVegetation": 0.0034,
+        "Highway": 0.9828,
+        "Industrial": 0.0034,
+        "Pasture": 0.0034,
+        "River": 0.0069
+      },
+      "prototypes": [
+        {
+          "sample_id": "Highway_Highway_1044",
+          "true_class": "Highway",
+          "distance": 2.1565,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c0_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c0_p0_fc.png"
+        },
+        {
+          "sample_id": "Highway_Highway_1262",
+          "true_class": "Highway",
+          "distance": 2.4725,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c0_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c0_p1_fc.png"
+        },
+        {
+          "sample_id": "Highway_Highway_1137",
+          "true_class": "Highway",
+          "distance": 2.4978,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c0_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c0_p2_fc.png"
+        },
+        {
+          "sample_id": "Highway_Highway_1076",
+          "true_class": "Highway",
+          "distance": 2.5487,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c0_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c0_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 1,
+      "name": "C01",
+      "semantic_tag": "High-NDWI Water/Moisture (SeaLake)",
+      "size": 299,
+      "dominant_class": "SeaLake",
+      "purity": 0.9967,
+      "mean_ndvi": -0.2708,
+      "mean_ndwi": 0.5083,
+      "mean_ndbi": -0.7234,
+      "mean_spectrum": [
+        1196.45,
+        888.22,
+        670.91,
+        381.15,
+        323.81,
+        279.82,
+        267.67,
+        218.7,
+        67.07,
+        6.24,
+        57.44,
+        35.1,
+        212.99
+      ],
+      "class_distribution": {
+        "River": 0.0033,
+        "SeaLake": 0.9967
+      },
+      "prototypes": [
+        {
+          "sample_id": "SeaLake_SeaLake_1061",
+          "true_class": "SeaLake",
+          "distance": 1.143,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c1_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c1_p0_fc.png"
+        },
+        {
+          "sample_id": "SeaLake_SeaLake_1299",
+          "true_class": "SeaLake",
+          "distance": 1.197,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c1_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c1_p1_fc.png"
+        },
+        {
+          "sample_id": "SeaLake_SeaLake_1054",
+          "true_class": "SeaLake",
+          "distance": 1.2091,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c1_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c1_p2_fc.png"
+        },
+        {
+          "sample_id": "SeaLake_SeaLake_1028",
+          "true_class": "SeaLake",
+          "distance": 1.231,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c1_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c1_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 2,
+      "name": "C02",
+      "semantic_tag": "High-NDVI Dense Vegetation (Pasture)",
+      "size": 150,
+      "dominant_class": "Pasture",
+      "purity": 0.9867,
+      "mean_ndvi": 0.6822,
+      "mean_ndwi": -0.5643,
+      "mean_ndbi": -0.5425,
+      "mean_spectrum": [
+        1279.67,
+        973.93,
+        901.02,
+        611.19,
+        1169.07,
+        2690.09,
+        3235.8,
+        3234.63,
+        1449.93,
+        15.23,
+        1944.94,
+        959.39,
+        3567.55
+      ],
+      "class_distribution": {
+        "HerbaceousVegetation": 0.0133,
+        "Pasture": 0.9867
+      },
+      "prototypes": [
+        {
+          "sample_id": "Pasture_Pasture_1266",
+          "true_class": "Pasture",
+          "distance": 3.4615,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c2_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c2_p0_fc.png"
+        },
+        {
+          "sample_id": "Pasture_Pasture_1004",
+          "true_class": "Pasture",
+          "distance": 3.8209,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c2_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c2_p1_fc.png"
+        },
+        {
+          "sample_id": "Pasture_Pasture_1239",
+          "true_class": "Pasture",
+          "distance": 3.9263,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c2_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c2_p2_fc.png"
+        },
+        {
+          "sample_id": "Pasture_Pasture_1259",
+          "true_class": "Pasture",
+          "distance": 3.9289,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c2_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c2_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 3,
+      "name": "C03",
+      "semantic_tag": "High-NDVI Dense Vegetation (Forest)",
+      "size": 299,
+      "dominant_class": "Forest",
+      "purity": 0.9967,
+      "mean_ndvi": 0.765,
+      "mean_ndwi": -0.6202,
+      "mean_ndbi": -0.6767,
+      "mean_spectrum": [
+        1061.15,
+        765.26,
+        650.69,
+        369.57,
+        722.54,
+        2187.92,
+        2841.9,
+        2776.04,
+        794.61,
+        8.43,
+        1375.52,
+        535.31,
+        3184.3
+      ],
+      "class_distribution": {
+        "Forest": 0.9967,
+        "Pasture": 0.0033
+      },
+      "prototypes": [
+        {
+          "sample_id": "Forest_Forest_1171",
+          "true_class": "Forest",
+          "distance": 1.6903,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c3_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c3_p0_fc.png"
+        },
+        {
+          "sample_id": "Forest_Forest_1367",
+          "true_class": "Forest",
+          "distance": 1.691,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c3_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c3_p1_fc.png"
+        },
+        {
+          "sample_id": "Forest_Forest_1133",
+          "true_class": "Forest",
+          "distance": 1.6964,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c3_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c3_p2_fc.png"
+        },
+        {
+          "sample_id": "Forest_Forest_1168",
+          "true_class": "Forest",
+          "distance": 1.7112,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c3_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c3_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 4,
+      "name": "C04",
+      "semantic_tag": "High-NDVI Dense Vegetation (Residential)",
+      "size": 305,
+      "dominant_class": "Residential",
+      "purity": 0.9705,
+      "mean_ndvi": 0.3737,
+      "mean_ndwi": -0.3389,
+      "mean_ndbi": -0.2583,
+      "mean_spectrum": [
+        1421.29,
+        1156.74,
+        1053.25,
+        972.55,
+        1184.14,
+        1949.44,
+        2278.72,
+        2132.93,
+        509.11,
+        10.54,
+        1857.48,
+        1257.19,
+        2467.22
+      ],
+      "class_distribution": {
+        "Highway": 0.0131,
+        "Industrial": 0.0164,
+        "Residential": 0.9705
+      },
+      "prototypes": [
+        {
+          "sample_id": "Residential_Residential_1076",
+          "true_class": "Residential",
+          "distance": 1.1715,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c4_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c4_p0_fc.png"
+        },
+        {
+          "sample_id": "Residential_Residential_1008",
+          "true_class": "Residential",
+          "distance": 1.3337,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c4_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c4_p1_fc.png"
+        },
+        {
+          "sample_id": "Residential_Residential_1101",
+          "true_class": "Residential",
+          "distance": 1.4027,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c4_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c4_p2_fc.png"
+        },
+        {
+          "sample_id": "Residential_Residential_1004",
+          "true_class": "Residential",
+          "distance": 1.4203,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c4_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c4_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 5,
+      "name": "C05",
+      "semantic_tag": "Moderate-NDVI Vegetated Cover (PermanentCrop)",
+      "size": 295,
+      "dominant_class": "PermanentCrop",
+      "purity": 0.9864,
+      "mean_ndvi": 0.349,
+      "mean_ndwi": -0.3788,
+      "mean_ndbi": -0.215,
+      "mean_spectrum": [
+        1337.92,
+        1170.22,
+        1203.09,
+        1288.89,
+        1565.82,
+        2364.04,
+        2745.68,
+        2670.55,
+        773.31,
+        12.43,
+        2607.32,
+        1725.25,
+        3006.57
+      ],
+      "class_distribution": {
+        "AnnualCrop": 0.0034,
+        "HerbaceousVegetation": 0.0034,
+        "Industrial": 0.0034,
+        "Pasture": 0.0034,
+        "PermanentCrop": 0.9864
+      },
+      "prototypes": [
+        {
+          "sample_id": "PermanentCrop_PermanentCrop_1256",
+          "true_class": "PermanentCrop",
+          "distance": 2.2971,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c5_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c5_p0_fc.png"
+        },
+        {
+          "sample_id": "PermanentCrop_PermanentCrop_1174",
+          "true_class": "PermanentCrop",
+          "distance": 2.3067,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c5_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c5_p1_fc.png"
+        },
+        {
+          "sample_id": "PermanentCrop_PermanentCrop_1307",
+          "true_class": "PermanentCrop",
+          "distance": 2.5163,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c5_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c5_p2_fc.png"
+        },
+        {
+          "sample_id": "PermanentCrop_PermanentCrop_117",
+          "true_class": "PermanentCrop",
+          "distance": 2.5688,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c5_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c5_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 6,
+      "name": "C06",
+      "semantic_tag": "High-NDVI Dense Vegetation (AnnualCrop)",
+      "size": 310,
+      "dominant_class": "AnnualCrop",
+      "purity": 0.9613,
+      "mean_ndvi": 0.3739,
+      "mean_ndwi": -0.3851,
+      "mean_ndbi": -0.2657,
+      "mean_spectrum": [
+        1429.89,
+        1287.19,
+        1353.27,
+        1389.38,
+        1768.31,
+        2748.29,
+        3175.6,
+        3048.53,
+        759.69,
+        12.65,
+        2767.07,
+        1768.48,
+        3489.96
+      ],
+      "class_distribution": {
+        "AnnualCrop": 0.9613,
+        "HerbaceousVegetation": 0.0065,
+        "Pasture": 0.0065,
+        "PermanentCrop": 0.0226,
+        "River": 0.0032
+      },
+      "prototypes": [
+        {
+          "sample_id": "AnnualCrop_AnnualCrop_116",
+          "true_class": "AnnualCrop",
+          "distance": 2.2617,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c6_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c6_p0_fc.png"
+        },
+        {
+          "sample_id": "AnnualCrop_AnnualCrop_1282",
+          "true_class": "AnnualCrop",
+          "distance": 2.3147,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c6_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c6_p1_fc.png"
+        },
+        {
+          "sample_id": "AnnualCrop_AnnualCrop_1332",
+          "true_class": "AnnualCrop",
+          "distance": 2.3531,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c6_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c6_p2_fc.png"
+        },
+        {
+          "sample_id": "AnnualCrop_AnnualCrop_1013",
+          "true_class": "AnnualCrop",
+          "distance": 2.501,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c6_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c6_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 7,
+      "name": "C07",
+      "semantic_tag": "High-NDVI Dense Vegetation (HerbaceousVegetation)",
+      "size": 111,
+      "dominant_class": "HerbaceousVegetation",
+      "purity": 0.982,
+      "mean_ndvi": 0.5094,
+      "mean_ndwi": -0.5003,
+      "mean_ndbi": -0.3504,
+      "mean_spectrum": [
+        1206.42,
+        989.3,
+        937.13,
+        914.54,
+        1390.46,
+        2309.42,
+        2707.04,
+        2813.99,
+        1426.04,
+        17.42,
+        2513.01,
+        1353.78,
+        3150.24
+      ],
+      "class_distribution": {
+        "HerbaceousVegetation": 0.982,
+        "Pasture": 0.018
+      },
+      "prototypes": [
+        {
+          "sample_id": "HerbaceousVegetation_HerbaceousVegetation_1291",
+          "true_class": "HerbaceousVegetation",
+          "distance": 2.8575,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c7_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c7_p0_fc.png"
+        },
+        {
+          "sample_id": "HerbaceousVegetation_HerbaceousVegetation_1304",
+          "true_class": "HerbaceousVegetation",
+          "distance": 2.9527,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c7_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c7_p1_fc.png"
+        },
+        {
+          "sample_id": "HerbaceousVegetation_HerbaceousVegetation_1153",
+          "true_class": "HerbaceousVegetation",
+          "distance": 2.9777,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c7_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c7_p2_fc.png"
+        },
+        {
+          "sample_id": "HerbaceousVegetation_HerbaceousVegetation_1081",
+          "true_class": "HerbaceousVegetation",
+          "distance": 3.0312,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c7_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c7_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 8,
+      "name": "C08",
+      "semantic_tag": "High-NDVI Dense Vegetation (Pasture)",
+      "size": 148,
+      "dominant_class": "Pasture",
+      "purity": 0.9662,
+      "mean_ndvi": 0.7179,
+      "mean_ndwi": -0.6031,
+      "mean_ndbi": -0.6036,
+      "mean_spectrum": [
+        1149.32,
+        890.98,
+        880.63,
+        584.12,
+        1106.06,
+        2908.83,
+        3667.76,
+        3557.43,
+        821.33,
+        9.92,
+        2003.0,
+        879.35,
+        4124.61
+      ],
+      "class_distribution": {
+        "Forest": 0.0068,
+        "HerbaceousVegetation": 0.0068,
+        "Highway": 0.0135,
+        "Pasture": 0.9662,
+        "River": 0.0068
+      },
+      "prototypes": [
+        {
+          "sample_id": "Pasture_Pasture_1012",
+          "true_class": "Pasture",
+          "distance": 2.1227,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c8_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c8_p0_fc.png"
+        },
+        {
+          "sample_id": "Pasture_Pasture_123",
+          "true_class": "Pasture",
+          "distance": 2.1505,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c8_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c8_p1_fc.png"
+        },
+        {
+          "sample_id": "Pasture_Pasture_1242",
+          "true_class": "Pasture",
+          "distance": 2.1919,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c8_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c8_p2_fc.png"
+        },
+        {
+          "sample_id": "Pasture_Pasture_1252",
+          "true_class": "Pasture",
+          "distance": 2.2049,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c8_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c8_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 9,
+      "name": "C09",
+      "semantic_tag": "Moderate-NDVI Vegetated Cover (Industrial)",
+      "size": 302,
+      "dominant_class": "Industrial",
+      "purity": 0.9702,
+      "mean_ndvi": 0.2162,
+      "mean_ndwi": -0.2212,
+      "mean_ndbi": -0.1594,
+      "mean_spectrum": [
+        1624.65,
+        1379.53,
+        1297.72,
+        1311.34,
+        1450.48,
+        1931.77,
+        2173.5,
+        2034.96,
+        531.29,
+        11.78,
+        2040.95,
+        1475.43,
+        2310.88
+      ],
+      "class_distribution": {
+        "Highway": 0.0166,
+        "Industrial": 0.9702,
+        "Residential": 0.0132
+      },
+      "prototypes": [
+        {
+          "sample_id": "Industrial_Industrial_128",
+          "true_class": "Industrial",
+          "distance": 2.3322,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c9_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c9_p0_fc.png"
+        },
+        {
+          "sample_id": "Industrial_Industrial_1257",
+          "true_class": "Industrial",
+          "distance": 2.3687,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c9_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c9_p1_fc.png"
+        },
+        {
+          "sample_id": "Industrial_Industrial_1053",
+          "true_class": "Industrial",
+          "distance": 2.5538,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c9_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c9_p2_fc.png"
+        },
+        {
+          "sample_id": "Industrial_Industrial_1252",
+          "true_class": "Industrial",
+          "distance": 2.5921,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c9_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c9_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 10,
+      "name": "C10",
+      "semantic_tag": "High-NDVI Dense Vegetation (River)",
+      "size": 304,
+      "dominant_class": "River",
+      "purity": 0.9704,
+      "mean_ndvi": 0.4966,
+      "mean_ndwi": -0.3618,
+      "mean_ndbi": -0.4942,
+      "mean_spectrum": [
+        1249.31,
+        966.5,
+        833.19,
+        598.01,
+        803.91,
+        1546.71,
+        1873.97,
+        1778.01,
+        403.33,
+        8.67,
+        1195.44,
+        601.86,
+        2062.74
+      ],
+      "class_distribution": {
+        "Forest": 0.0033,
+        "Highway": 0.0099,
+        "Pasture": 0.0066,
+        "PermanentCrop": 0.0033,
+        "River": 0.9704,
+        "SeaLake": 0.0066
+      },
+      "prototypes": [
+        {
+          "sample_id": "River_River_1224",
+          "true_class": "River",
+          "distance": 2.2629,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c10_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c10_p0_fc.png"
+        },
+        {
+          "sample_id": "River_River_1338",
+          "true_class": "River",
+          "distance": 2.2945,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c10_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c10_p1_fc.png"
+        },
+        {
+          "sample_id": "River_River_1346",
+          "true_class": "River",
+          "distance": 2.3709,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c10_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c10_p2_fc.png"
+        },
+        {
+          "sample_id": "River_River_1040",
+          "true_class": "River",
+          "distance": 2.3778,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c10_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c10_p3_fc.png"
+        }
+      ]
+    },
+    {
+      "concept_id": 11,
+      "name": "C11",
+      "semantic_tag": "Moderate-NDVI Vegetated Cover (HerbaceousVegetation)",
+      "size": 186,
+      "dominant_class": "HerbaceousVegetation",
+      "purity": 0.9892,
+      "mean_ndvi": 0.3117,
+      "mean_ndwi": -0.3172,
+      "mean_ndbi": -0.1629,
+      "mean_spectrum": [
+        1431.93,
+        1229.58,
+        1167.96,
+        1182.14,
+        1451.89,
+        2018.17,
+        2272.92,
+        2252.9,
+        910.8,
+        16.57,
+        2483.08,
+        1621.71,
+        2509.65
+      ],
+      "class_distribution": {
+        "AnnualCrop": 0.0054,
+        "HerbaceousVegetation": 0.9892,
+        "PermanentCrop": 0.0054
+      },
+      "prototypes": [
+        {
+          "sample_id": "HerbaceousVegetation_HerbaceousVegetation_1062",
+          "true_class": "HerbaceousVegetation",
+          "distance": 3.1426,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c11_p0_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c11_p0_fc.png"
+        },
+        {
+          "sample_id": "HerbaceousVegetation_HerbaceousVegetation_1145",
+          "true_class": "HerbaceousVegetation",
+          "distance": 3.1524,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c11_p1_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c11_p1_fc.png"
+        },
+        {
+          "sample_id": "HerbaceousVegetation_HerbaceousVegetation_120",
+          "true_class": "HerbaceousVegetation",
+          "distance": 3.3489,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c11_p2_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c11_p2_fc.png"
+        },
+        {
+          "sample_id": "HerbaceousVegetation_HerbaceousVegetation_1009",
+          "true_class": "HerbaceousVegetation",
+          "distance": 3.4202,
+          "rgb_image": "/artifacts/explanations/concepts/cnn_c11_p3_rgb.png",
+          "fc_image": "/artifacts/explanations/concepts/cnn_c11_p3_fc.png"
+        }
+      ]
+    }
+  ]
+}

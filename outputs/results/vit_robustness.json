@@ -1,0 +1,62 @@
+{
+  "run_name": "vit",
+  "noise_robustness": [
+    {
+      "noise_std": 0.0,
+      "accuracy": 0.9659
+    },
+    {
+      "noise_std": 0.01,
+      "accuracy": 0.9652
+    },
+    {
+      "noise_std": 0.03,
+      "accuracy": 0.9622
+    },
+    {
+      "noise_std": 0.05,
+      "accuracy": 0.9593
+    },
+    {
+      "noise_std": 0.1,
+      "accuracy": 0.9047
+    }
+  ],
+  "band_group_drop": [
+    {
+      "condition": "All 13 bands (clean)",
+      "accuracy": 0.9659
+    },
+    {
+      "condition": "Drop VIS (B01-B04)",
+      "accuracy": 0.4667
+    },
+    {
+      "condition": "Drop RedEdge (B05-B07)",
+      "accuracy": 0.3842
+    },
+    {
+      "condition": "Drop NIR (B08, B8A)",
+      "accuracy": 0.2331
+    },
+    {
+      "condition": "Drop SWIR (B11, B12)",
+      "accuracy": 0.3156
+    }
+  ],
+  "simulated_domain_shift": [
+    {
+      "shift_regime": "Clean test (source domain)",
+      "accuracy": 0.9659
+    },
+    {
+      "shift_regime": "Mild haze + phenology shift",
+      "accuracy": 0.8998
+    },
+    {
+      "shift_regime": "Strong seasonal/haze shift",
+      "accuracy": 0.7323
+    }
+  ],
+  "limitation_note": "EuroSAT-MS distributed in class folders does not include tile-level geographic coordinates for a true regional holdout; therefore domain shift is evaluated via controlled spectral/atmospheric perturbations rather than cross-region testing."
+}

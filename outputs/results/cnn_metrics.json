@@ -1,0 +1,42 @@
+{
+  "run_name": "cnn",
+  "model_name": "CNN",
+  "input_mode": "13-band",
+  "image_size": 64,
+  "test_samples": 4050,
+  "params_count": 205627,
+  "epochs": 8,
+  "train_seconds": 1822.72,
+  "test_accuracy": 0.9756,
+  "macro_f1": 0.9746,
+  "weighted_f1": 0.9755,
+  "ece": 0.0433,
+  "mean_entropy": 0.3251,
+  "mean_band_attention": {
+    "B01": 0.47668,
+    "B02": 0.41522,
+    "B03": 0.53988,
+    "B04": 0.49106,
+    "B05": 0.39366,
+    "B06": 0.52662,
+    "B07": 0.5078,
+    "B08": 0.44158,
+    "B8A": 0.3884,
+    "B09": 0.37879,
+    "B10": 0.56165,
+    "B11": 0.51292,
+    "B12": 0.45871
+  },
+  "per_class_f1": {
+    "AnnualCrop": 0.967,
+    "Forest": 0.9912,
+    "HerbaceousVegetation": 0.9721,
+    "Highway": 0.9557,
+    "Industrial": 0.9733,
+    "Pasture": 0.9684,
+    "PermanentCrop": 0.9502,
+    "Residential": 0.9889,
+    "River": 0.9814,
+    "SeaLake": 0.9978
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "run_name": "cnn_rgb",
+  "arch": "cnn",
+  "input_mode": "RGB-3band",
+  "epochs": 6,
+  "params_count": 203083,
+  "train_seconds": 1036.38,
+  "best_val_acc": 0.9341,
+  "checkpoint": "C:\\Users\\didde\\Downloads\\major project\\models\\cnn_rgb_best.pt"
+}

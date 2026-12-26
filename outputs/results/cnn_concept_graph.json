@@ -1,0 +1,212 @@
+{
+  "nodes": [
+    {
+      "id": "class:AnnualCrop",
+      "kind": "class",
+      "label": "AnnualCrop"
+    },
+    {
+      "id": "class:Forest",
+      "kind": "class",
+      "label": "Forest"
+    },
+    {
+      "id": "class:HerbaceousVegetation",
+      "kind": "class",
+      "label": "HerbaceousVegetation"
+    },
+    {
+      "id": "class:Highway",
+      "kind": "class",
+      "label": "Highway"
+    },
+    {
+      "id": "class:Industrial",
+      "kind": "class",
+      "label": "Industrial"
+    },
+    {
+      "id": "class:Pasture",
+      "kind": "class",
+      "label": "Pasture"
+    },
+    {
+      "id": "class:PermanentCrop",
+      "kind": "class",
+      "label": "PermanentCrop"
+    },
+    {
+      "id": "class:Residential",
+      "kind": "class",
+      "label": "Residential"
+    },
+    {
+      "id": "class:River",
+      "kind": "class",
+      "label": "River"
+    },
+    {
+      "id": "class:SeaLake",
+      "kind": "class",
+      "label": "SeaLake"
+    },
+    {
+      "id": "concept:C00",
+      "kind": "concept",
+      "label": "C00: Highway",
+      "purity": 0.9828
+    },
+    {
+      "id": "concept:C01",
+      "kind": "concept",
+      "label": "C01: SeaLake",
+      "purity": 0.9967
+    },
+    {
+      "id": "concept:C02",
+      "kind": "concept",
+      "label": "C02: Pasture",
+      "purity": 0.9867
+    },
+    {
+      "id": "concept:C03",
+      "kind": "concept",
+      "label": "C03: Forest",
+      "purity": 0.9967
+    },
+    {
+      "id": "concept:C04",
+      "kind": "concept",
+      "label": "C04: Residential",
+      "purity": 0.9705
+    },
+    {
+      "id": "concept:C05",
+      "kind": "concept",
+      "label": "C05: PermanentCrop",
+      "purity": 0.9864
+    },
+    {
+      "id": "concept:C06",
+      "kind": "concept",
+      "label": "C06: AnnualCrop",
+      "purity": 0.9613
+    },
+    {
+      "id": "concept:C07",
+      "kind": "concept",
+      "label": "C07: HerbaceousVegetation",
+      "purity": 0.982
+    },
+    {
+      "id": "concept:C08",
+      "kind": "concept",
+      "label": "C08: Pasture",
+      "purity": 0.9662
+    },
+    {
+      "id": "concept:C09",
+      "kind": "concept",
+      "label": "C09: Industrial",
+      "purity": 0.9702
+    },
+    {
+      "id": "concept:C10",
+      "kind": "concept",
+      "label": "C10: River",
+      "purity": 0.9704
+    },
+    {
+      "id": "concept:C11",
+      "kind": "concept",
+      "label": "C11: HerbaceousVegetation",
+      "purity": 0.9892
+    }
+  ],
+  "edges": [
+    {
+      "source": "class:AnnualCrop",
+      "target": "concept:C06",
+      "weight": 0.9613,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:Forest",
+      "target": "concept:C03",
+      "weight": 0.9967,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:HerbaceousVegetation",
+      "target": "concept:C07",
+      "weight": 0.982,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:HerbaceousVegetation",
+      "target": "concept:C11",
+      "weight": 0.9892,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:Highway",
+      "target": "concept:C00",
+      "weight": 0.9828,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:Industrial",
+      "target": "concept:C09",
+      "weight": 0.9702,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:Pasture",
+      "target": "concept:C02",
+      "weight": 0.9867,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:Pasture",
+      "target": "concept:C08",
+      "weight": 0.9662,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:PermanentCrop",
+      "target": "concept:C05",
+      "weight": 0.9864,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:Residential",
+      "target": "concept:C04",
+      "weight": 0.9705,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:River",
+      "target": "concept:C10",
+      "weight": 0.9704,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "class:SeaLake",
+      "target": "concept:C01",
+      "weight": 0.9967,
+      "relation": "class_assoc"
+    },
+    {
+      "source": "concept:C02",
+      "target": "concept:C08",
+      "weight": 0.7989,
+      "relation": "latent_sim"
+    },
+    {
+      "source": "concept:C07",
+      "target": "concept:C11",
+      "weight": 0.7932,
+      "relation": "latent_sim"
+    }
+  ]
+}

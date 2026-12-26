@@ -1,0 +1,33 @@
+{
+  "dataset": "EuroSAT-MS (Sentinel-2 Level-1C, 13 bands)",
+  "total_samples": 27000,
+  "num_classes": 10,
+  "bands": 13,
+  "native_resolution": [
+    64,
+    64
+  ],
+  "target_resolution": [
+    64,
+    64
+  ],
+  "split_counts": {
+    "train": 18900,
+    "val": 4050,
+    "test": 4050
+  },
+  "class_counts": {
+    "AnnualCrop": 3000,
+    "Forest": 3000,
+    "HerbaceousVegetation": 3000,
+    "Highway": 2500,
+    "Industrial": 2500,
+    "Pasture": 2000,
+    "PermanentCrop": 2500,
+    "Residential": 3000,
+    "River": 2500,
+    "SeaLake": 3000
+  },
+  "excluded_samples": [],
+  "seed": 42
+}

@@ -1,0 +1,28 @@
+{
+  "run_name": "cnn_rgb",
+  "model_name": "CNN",
+  "input_mode": "RGB-3band",
+  "image_size": 64,
+  "test_samples": 4050,
+  "params_count": 203083,
+  "epochs": 6,
+  "train_seconds": 1036.38,
+  "test_accuracy": 0.9338,
+  "macro_f1": 0.932,
+  "weighted_f1": 0.9338,
+  "ece": 0.0505,
+  "mean_entropy": 0.4426,
+  "mean_band_attention": null,
+  "per_class_f1": {
+    "AnnualCrop": 0.9083,
+    "Forest": 0.9813,
+    "HerbaceousVegetation": 0.9181,
+    "Highway": 0.9176,
+    "Industrial": 0.9362,
+    "Pasture": 0.9351,
+    "PermanentCrop": 0.8704,
+    "Residential": 0.9754,
+    "River": 0.8964,
+    "SeaLake": 0.981
+  }
+}

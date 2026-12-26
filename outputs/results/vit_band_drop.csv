@@ -1,0 +1,6 @@
+condition,accuracy
+All 13 bands (clean),0.9659
+Drop VIS (B01-B04),0.4667
+Drop RedEdge (B05-B07),0.3842
+"Drop NIR (B08, B8A)",0.2331
+"Drop SWIR (B11, B12)",0.3156

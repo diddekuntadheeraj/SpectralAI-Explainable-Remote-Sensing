@@ -1,0 +1,10 @@
+{
+  "run_name": "vit",
+  "arch": "vit",
+  "input_mode": "13-band",
+  "epochs": 10,
+  "params_count": 150497,
+  "train_seconds": 1948.36,
+  "best_val_acc": 0.9607,
+  "checkpoint": "C:\\Users\\didde\\Downloads\\major project\\models\\vit_best.pt"
+}

@@ -1,0 +1,10 @@
+{
+  "run_name": "cnn",
+  "arch": "cnn",
+  "input_mode": "13-band",
+  "epochs": 8,
+  "params_count": 205627,
+  "train_seconds": 1822.72,
+  "best_val_acc": 0.9758,
+  "checkpoint": "C:\\Users\\didde\\Downloads\\major project\\models\\cnn_best.pt"
+}

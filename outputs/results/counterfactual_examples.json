@@ -1,0 +1,472 @@
+[
+  {
+    "sample_id": "AnnualCrop_AnnualCrop_1002",
+    "model_name": "CNN",
+    "original_class": "AnnualCrop",
+    "target_class": "Highway",
+    "counterfactual_class": "Highway",
+    "valid": true,
+    "orig_prob": 0.9392,
+    "cf_prob": 0.9539,
+    "target_prob_before": 0.0189,
+    "target_prob_after": 0.9539,
+    "proximity": 0.0746,
+    "sparsity": 0.0769,
+    "plausibility": 0.8983,
+    "locality": 0.6562,
+    "stability": 1.0,
+    "band_deltas": {
+      "B01": 0.0849,
+      "B02": 0.1238,
+      "B03": 0.037,
+      "B04": 0.1998,
+      "B05": 0.0789,
+      "B06": -0.194,
+      "B07": -0.0135,
+      "B08": -0.2225,
+      "B8A": -0.223,
+      "B09": -0.2464,
+      "B10": 0.03,
+      "B11": -0.0677,
+      "B12": -0.2394
+    },
+    "top_concept_shifts": [
+      {
+        "concept": "C06",
+        "before": 0.9019,
+        "after": 0.1819,
+        "delta": -0.7199
+      },
+      {
+        "concept": "C00",
+        "before": 0.1832,
+        "after": 0.8446,
+        "delta": 0.6614
+      },
+      {
+        "concept": "C08",
+        "before": 0.2206,
+        "after": -0.0583,
+        "delta": -0.279
+      },
+      {
+        "concept": "C09",
+        "before": -0.0616,
+        "after": 0.2042,
+        "delta": 0.2658
+      },
+      {
+        "concept": "C02",
+        "before": 0.0758,
+        "after": -0.178,
+        "delta": -0.2538
+      },
+      {
+        "concept": "C10",
+        "before": 0.0204,
+        "after": 0.2029,
+        "delta": 0.1825
+      }
+    ],
+    "orig_probs_all": {
+      "AnnualCrop": 0.9392,
+      "Forest": 0.0018,
+      "HerbaceousVegetation": 0.0012,
+      "Highway": 0.0189,
+      "Industrial": 0.0032,
+      "Pasture": 0.0149,
+      "PermanentCrop": 0.0043,
+      "Residential": 0.0041,
+      "River": 0.0089,
+      "SeaLake": 0.0035
+    },
+    "cf_probs_all": {
+      "AnnualCrop": 0.0113,
+      "Forest": 0.0021,
+      "HerbaceousVegetation": 0.0011,
+      "Highway": 0.9539,
+      "Industrial": 0.0104,
+      "Pasture": 0.0019,
+      "PermanentCrop": 0.0055,
+      "Residential": 0.0011,
+      "River": 0.01,
+      "SeaLake": 0.0028
+    }
+  },
+  {
+    "sample_id": "Forest_Forest_1",
+    "model_name": "CNN",
+    "original_class": "Forest",
+    "target_class": "River",
+    "counterfactual_class": "River",
+    "valid": true,
+    "orig_prob": 0.9606,
+    "cf_prob": 0.9329,
+    "target_prob_before": 0.0057,
+    "target_prob_after": 0.9329,
+    "proximity": 0.0578,
+    "sparsity": 0.0769,
+    "plausibility": 0.9234,
+    "locality": 0.7891,
+    "stability": 1.0,
+    "band_deltas": {
+      "B01": -0.0885,
+      "B02": -0.1125,
+      "B03": 0.2514,
+      "B04": -0.2536,
+      "B05": 0.1246,
+      "B06": 0.2813,
+      "B07": -0.2495,
+      "B08": -0.0668,
+      "B8A": -0.2509,
+      "B09": 0.0132,
+      "B10": 0.1748,
+      "B11": -0.3423,
+      "B12": 0.1775
+    },
+    "top_concept_shifts": [
+      {
+        "concept": "C03",
+        "before": 0.9809,
+        "after": -0.08,
+        "delta": -1.0609
+      },
+      {
+        "concept": "C10",
+        "before": -0.0831,
+        "after": 0.8749,
+        "delta": 0.958
+      },
+      {
+        "concept": "C02",
+        "before": -0.2231,
+        "after": -0.0044,
+        "delta": 0.2187
+      },
+      {
+        "concept": "C08",
+        "before": -0.1668,
+        "after": -0.019,
+        "delta": 0.1477
+      },
+      {
+        "concept": "C05",
+        "before": -0.0805,
+        "after": 0.0244,
+        "delta": 0.1049
+      },
+      {
+        "concept": "C07",
+        "before": -0.0813,
+        "after": -0.0024,
+        "delta": 0.0789
+      }
+    ],
+    "orig_probs_all": {
+      "AnnualCrop": 0.005,
+      "Forest": 0.9606,
+      "HerbaceousVegetation": 0.003,
+      "Highway": 0.0043,
+      "Industrial": 0.0047,
+      "Pasture": 0.0021,
+      "PermanentCrop": 0.0053,
+      "Residential": 0.0054,
+      "River": 0.0057,
+      "SeaLake": 0.0038
+    },
+    "cf_probs_all": {
+      "AnnualCrop": 0.005,
+      "Forest": 0.0096,
+      "HerbaceousVegetation": 0.0087,
+      "Highway": 0.0032,
+      "Industrial": 0.0092,
+      "Pasture": 0.0098,
+      "PermanentCrop": 0.0054,
+      "Residential": 0.0087,
+      "River": 0.9329,
+      "SeaLake": 0.0076
+    }
+  },
+  {
+    "sample_id": "Highway_Highway_1006",
+    "model_name": "CNN",
+    "original_class": "Highway",
+    "target_class": "Industrial",
+    "counterfactual_class": "Industrial",
+    "valid": true,
+    "orig_prob": 0.9766,
+    "cf_prob": 0.9191,
+    "target_prob_before": 0.0054,
+    "target_prob_after": 0.9191,
+    "proximity": 0.0561,
+    "sparsity": 0.0,
+    "plausibility": 0.9511,
+    "locality": 0.7109,
+    "stability": 1.0,
+    "band_deltas": {
+      "B01": 0.1086,
+      "B02": 0.1854,
+      "B03": -0.1617,
+      "B04": -0.0725,
+      "B05": 0.3369,
+      "B06": -0.0771,
+      "B07": 0.35,
+      "B08": -0.35,
+      "B8A": -0.1736,
+      "B09": -0.2419,
+      "B10": -0.0817,
+      "B11": 0.1267,
+      "B12": 0.0763
+    },
+    "top_concept_shifts": [
+      {
+        "concept": "C00",
+        "before": 0.9192,
+        "after": -0.1218,
+        "delta": -1.041
+      },
+      {
+        "concept": "C09",
+        "before": 0.1581,
+        "after": 0.8272,
+        "delta": 0.6691
+      },
+      {
+        "concept": "C08",
+        "before": -0.0814,
+        "after": 0.1313,
+        "delta": 0.2128
+      },
+      {
+        "concept": "C05",
+        "before": -0.0012,
+        "after": -0.2014,
+        "delta": -0.2002
+      },
+      {
+        "concept": "C11",
+        "before": 0.0096,
+        "after": -0.1637,
+        "delta": -0.1733
+      },
+      {
+        "concept": "C10",
+        "before": 0.0811,
+        "after": -0.0694,
+        "delta": -0.1504
+      }
+    ],
+    "orig_probs_all": {
+      "AnnualCrop": 0.0019,
+      "Forest": 0.003,
+      "HerbaceousVegetation": 0.0019,
+      "Highway": 0.9766,
+      "Industrial": 0.0054,
+      "Pasture": 0.0012,
+      "PermanentCrop": 0.0035,
+      "Residential": 0.0014,
+      "River": 0.0028,
+      "SeaLake": 0.0022
+    },
+    "cf_probs_all": {
+      "AnnualCrop": 0.0055,
+      "Forest": 0.0075,
+      "HerbaceousVegetation": 0.0059,
+      "Highway": 0.0029,
+      "Industrial": 0.9191,
+      "Pasture": 0.0146,
+      "PermanentCrop": 0.0051,
+      "Residential": 0.0246,
+      "River": 0.0074,
+      "SeaLake": 0.0074
+    }
+  },
+  {
+    "sample_id": "Residential_Residential_1016",
+    "model_name": "CNN",
+    "original_class": "Residential",
+    "target_class": "Industrial",
+    "counterfactual_class": "Industrial",
+    "valid": true,
+    "orig_prob": 0.9268,
+    "cf_prob": 0.9556,
+    "target_prob_before": 0.0315,
+    "target_prob_after": 0.9556,
+    "proximity": 0.068,
+    "sparsity": 0.0769,
+    "plausibility": 0.9614,
+    "locality": 0.7734,
+    "stability": 1.0,
+    "band_deltas": {
+      "B01": -0.0612,
+      "B02": 0.0642,
+      "B03": 0.092,
+      "B04": 0.0415,
+      "B05": 0.0112,
+      "B06": 0.0424,
+      "B07": -0.0883,
+      "B08": -0.1495,
+      "B8A": -0.0403,
+      "B09": 0.0232,
+      "B10": -0.0542,
+      "B11": -0.0256,
+      "B12": -0.0403
+    },
+    "top_concept_shifts": [
+      {
+        "concept": "C04",
+        "before": 0.8717,
+        "after": -0.0148,
+        "delta": -0.8865
+      },
+      {
+        "concept": "C09",
+        "before": 0.2544,
+        "after": 0.9303,
+        "delta": 0.676
+      },
+      {
+        "concept": "C08",
+        "before": -0.1485,
+        "after": 0.1142,
+        "delta": 0.2627
+      },
+      {
+        "concept": "C02",
+        "before": -0.2008,
+        "after": -0.0232,
+        "delta": 0.1776
+      },
+      {
+        "concept": "C00",
+        "before": -0.0874,
+        "after": 0.0598,
+        "delta": 0.1472
+      },
+      {
+        "concept": "C10",
+        "before": -0.2391,
+        "after": -0.0932,
+        "delta": 0.1459
+      }
+    ],
+    "orig_probs_all": {
+      "AnnualCrop": 0.0047,
+      "Forest": 0.0057,
+      "HerbaceousVegetation": 0.0035,
+      "Highway": 0.009,
+      "Industrial": 0.0315,
+      "Pasture": 0.0046,
+      "PermanentCrop": 0.0022,
+      "Residential": 0.9268,
+      "River": 0.0056,
+      "SeaLake": 0.0065
+    },
+    "cf_probs_all": {
+      "AnnualCrop": 0.0039,
+      "Forest": 0.0048,
+      "HerbaceousVegetation": 0.0036,
+      "Highway": 0.0074,
+      "Industrial": 0.9556,
+      "Pasture": 0.0067,
+      "PermanentCrop": 0.0023,
+      "Residential": 0.0078,
+      "River": 0.0031,
+      "SeaLake": 0.0047
+    }
+  },
+  {
+    "sample_id": "River_River_100",
+    "model_name": "CNN",
+    "original_class": "River",
+    "target_class": "Pasture",
+    "counterfactual_class": "Pasture",
+    "valid": true,
+    "orig_prob": 0.9672,
+    "cf_prob": 0.6921,
+    "target_prob_before": 0.0089,
+    "target_prob_after": 0.6921,
+    "proximity": 0.0635,
+    "sparsity": 0.0,
+    "plausibility": 0.8153,
+    "locality": 0.7422,
+    "stability": 1.0,
+    "band_deltas": {
+      "B01": 0.1386,
+      "B02": -0.0815,
+      "B03": -0.0285,
+      "B04": -0.3087,
+      "B05": -0.3448,
+      "B06": 0.1969,
+      "B07": 0.3056,
+      "B08": 0.1821,
+      "B8A": 0.35,
+      "B09": 0.2881,
+      "B10": 0.2324,
+      "B11": 0.1588,
+      "B12": 0.35
+    },
+    "top_concept_shifts": [
+      {
+        "concept": "C10",
+        "before": 0.9043,
+        "after": -0.0269,
+        "delta": -0.9311
+      },
+      {
+        "concept": "C08",
+        "before": 0.1033,
+        "after": 0.6768,
+        "delta": 0.5735
+      },
+      {
+        "concept": "C02",
+        "before": 0.1124,
+        "after": 0.5518,
+        "delta": 0.4394
+      },
+      {
+        "concept": "C06",
+        "before": 0.0436,
+        "after": 0.3987,
+        "delta": 0.3551
+      },
+      {
+        "concept": "C00",
+        "before": 0.1006,
+        "after": -0.0498,
+        "delta": -0.1504
+      },
+      {
+        "concept": "C05",
+        "before": 0.0073,
+        "after": -0.1213,
+        "delta": -0.1286
+      }
+    ],
+    "orig_probs_all": {
+      "AnnualCrop": 0.0052,
+      "Forest": 0.0013,
+      "HerbaceousVegetation": 0.0029,
+      "Highway": 0.0051,
+      "Industrial": 0.0024,
+      "Pasture": 0.0089,
+      "PermanentCrop": 0.0028,
+      "Residential": 0.002,
+      "River": 0.9672,
+      "SeaLake": 0.0023
+    },
+    "cf_probs_all": {
+      "AnnualCrop": 0.1436,
+      "Forest": 0.0136,
+      "HerbaceousVegetation": 0.04,
+      "Highway": 0.0166,
+      "Industrial": 0.0191,
+      "Pasture": 0.6921,
+      "PermanentCrop": 0.0057,
+      "Residential": 0.0167,
+      "River": 0.025,
+      "SeaLake": 0.0277
+    }
+  }
+]

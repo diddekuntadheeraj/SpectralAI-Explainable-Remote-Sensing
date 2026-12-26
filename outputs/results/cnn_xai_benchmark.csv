@@ -1,0 +1,5 @@
+model_name,method,deletion_auc,insertion_auc,stability_cosine,stability_spearman,ms_per_image,sample_count
+CNN,Grad-CAM,0.6675,0.8034,0.5564,0.5019,63.13,30
+CNN,Integrated Gradients,0.654,0.8583,0.9343,0.7892,284.81,30
+CNN,LIME,0.6234,0.8744,0.707,0.386,871.76,30
+CNN,GradientSHAP,0.6449,0.8664,0.85,0.5923,148.55,30

@@ -1,0 +1,31 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local secrets (keep .env.example committed instead)
+.env
+
+# Large raw dataset & gigabyte memmap binaries (too large for GitHub)
+data/EuroSAT_MS.zip
+data/EuroSAT_MS.zip.part
+data/_dl_segs/
+data/_extract_tmp/
+data/raw/
+data/split_manifest.csv
+data/cache/*.dat
+data/cache/*.npy
+data/cache/*.csv
+data/cache/cache_meta.json
+
+# Keep small train-only normalization stats (1.3 KB) for live GeoTIFF inference
+!data/cache/band_stats.json
+
+# Runtime caches / user uploads / SQLite local logs
+outputs/.mplconfig/
+outputs/uploads/
+outputs/experiments.db
+*.log

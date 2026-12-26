@@ -1,0 +1,5 @@
+model_name,method,deletion_auc,insertion_auc,stability_cosine,stability_spearman,ms_per_image,sample_count
+VIT,Grad-CAM,0.7619,0.802,0.8773,0.8241,34.82,30
+VIT,Integrated Gradients,0.6553,0.8703,0.9823,0.9638,12937.49,30
+VIT,LIME,0.6498,0.8733,0.7183,0.3781,490.26,30
+VIT,GradientSHAP,0.6617,0.8675,0.7809,0.5962,78.82,30
